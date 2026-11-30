@@ -13,7 +13,7 @@
     "name": "네이버",
     "organizations": [
       {
-        "followers": 2730,
+        "followers": 2732,
         "organization_id": "naver",
         "public_repos": 294
       }
@@ -45,7 +45,7 @@
       {
         "followers": 383,
         "organization_id": "sendbird",
-        "public_repos": 211
+        "public_repos": 212
       }
     ]
   },
@@ -73,7 +73,7 @@
     "name": "라인",
     "organizations": [
       {
-        "followers": 1523,
+        "followers": 1524,
         "organization_id": "line",
         "public_repos": 151
       }
@@ -83,7 +83,7 @@
     "name": "당근마켓",
     "organizations": [
       {
-        "followers": 1265,
+        "followers": 1266,
         "organization_id": "daangn",
         "public_repos": 117
       }
@@ -163,7 +163,7 @@
     "name": "카카오",
     "organizations": [
       {
-        "followers": 656,
+        "followers": 658,
         "organization_id": "kakao",
         "public_repos": 74
       }
@@ -263,7 +263,7 @@
     "name": "비바리퍼블리카",
     "organizations": [
       {
-        "followers": 1980,
+        "followers": 1981,
         "organization_id": "toss",
         "public_repos": 49
       }
@@ -438,7 +438,7 @@
         "public_repos": 4
       },
       {
-        "followers": 134,
+        "followers": 135,
         "organization_id": "42dot",
         "public_repos": 7
       }
