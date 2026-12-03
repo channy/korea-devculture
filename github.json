@@ -13,9 +13,9 @@
     "name": "네이버",
     "organizations": [
       {
-        "followers": 2729,
+        "followers": 2728,
         "organization_id": "naver",
-        "public_repos": 294
+        "public_repos": 295
       }
     ]
   },
@@ -33,7 +33,7 @@
     "name": "삼성전자",
     "organizations": [
       {
-        "followers": 1753,
+        "followers": 1754,
         "organization_id": "Samsung",
         "public_repos": 189
       }
@@ -73,7 +73,7 @@
     "name": "라인",
     "organizations": [
       {
-        "followers": 1522,
+        "followers": 1523,
         "organization_id": "line",
         "public_repos": 151
       }
@@ -83,7 +83,7 @@
     "name": "당근마켓",
     "organizations": [
       {
-        "followers": 1266,
+        "followers": 1265,
         "organization_id": "daangn",
         "public_repos": 117
       }
@@ -223,7 +223,7 @@
     "name": "쏘카",
     "organizations": [
       {
-        "followers": 122,
+        "followers": 123,
         "organization_id": "socar-inc",
         "public_repos": 0
       }
@@ -243,7 +243,7 @@
     "name": "엔씨소프트",
     "organizations": [
       {
-        "followers": 153,
+        "followers": 152,
         "organization_id": "ncsoft",
         "public_repos": 40
       }
@@ -253,7 +253,7 @@
     "name": "버켓플레이스",
     "organizations": [
       {
-        "followers": 127,
+        "followers": 128,
         "organization_id": "bucketplace",
         "public_repos": 12
       }
@@ -263,7 +263,7 @@
     "name": "비바리퍼블리카",
     "organizations": [
       {
-        "followers": 1980,
+        "followers": 1979,
         "organization_id": "toss",
         "public_repos": 49
       }
