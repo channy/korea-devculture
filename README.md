@@ -18,7 +18,7 @@
 | 플라네타리움 | 220 | 221 | https://github.com/planetarium |
 | 센드버드 | 212 | 383 | https://github.com/sendbird |
 | 인베슘 | 203 | 80 | https://github.com/hamonikr |
-| 삼성전자 | 189 | 1754 | https://github.com/Samsung |
+| 삼성전자 | 190 | 1754 | https://github.com/Samsung |
 | 데브시스터즈 | 187 | 284 | https://github.com/devsisters |
 | 래블업 | 152 | 192 | https://github.com/lablup |
 | 라인 | 151 | 1523 | https://github.com/line |

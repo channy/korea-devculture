@@ -8,7 +8,7 @@
 | 티맥스클라우드 | 271 | 56 | https://github.com/tmax-cloud |
 | 네이버 | 295 | 2728 | https://github.com/naver |
 | 인베슘 | 203 | 80 | https://github.com/hamonikr |
-| 삼성전자 | 189 | 1754 | https://github.com/Samsung |
+| 삼성전자 | 190 | 1754 | https://github.com/Samsung |
 | 센드버드 | 212 | 383 | https://github.com/sendbird |
 | 데브시스터즈 | 187 | 284 | https://github.com/devsisters |
 | 리디 | 114 | 180 | https://github.com/ridi |
@@ -20,17 +20,17 @@
 | 삼성SDS | 95 | 39 | https://github.com/samsung-cnct (81)<br />https://github.com/SDSACT (7)<br />https://github.com/samsungsds-rnd (7) |
 | 뤼이드 | 50 | 69 | https://github.com/riiid |
 | 버즈빌 | 15 | 29 | https://github.com/Buzzvil |
-| 카카오 | 74 | 658 | https://github.com/kakao |
+| 카카오 | 74 | 659 | https://github.com/kakao |
 | 네이버클라우드 | 62 | 142 | https://github.com/NaverCloudPlatform |
 | 카카오브레인 | 40 | 510 | https://github.com/kakaobrain |
 | 그린랩스 | 44 | 72 | https://github.com/green-labs |
 | 직방 | 36 | 58 | https://github.com/zigbang |
-| 우아한형제들 | 19 | 220 | https://github.com/woowabros |
+| 우아한형제들 | 19 | 221 | https://github.com/woowabros |
 | 쏘카 | 0 | 123 | https://github.com/socar-inc |
-| 한글과컴퓨터 | 5 | 37 | https://github.com/hancom-io |
+| 한글과컴퓨터 | 6 | 37 | https://github.com/hancom-io |
 | 엔씨소프트 | 40 | 152 | https://github.com/ncsoft |
 | 버켓플레이스 | 12 | 128 | https://github.com/bucketplace |
-| 비바리퍼블리카 | 49 | 1979 | https://github.com/toss |
+| 비바리퍼블리카 | 49 | 1978 | https://github.com/toss |
 | 마이리얼트립 | 4 | 61 | https://github.com/myrealtrip |
 | 쿠팡 | 18 | 102 | https://github.com/coupang |
 | LG전자 | 22 | 139 | https://github.com/LGE-OSS |
@@ -41,7 +41,7 @@
 | 뱅크샐러드 | 19 | 107 | https://github.com/banksalad |
 | 카카오엔터프라이즈 | 23 | 93 | https://github.com/kakaoenterprise |
 | 딜리셔스 | 10 | 25 | https://github.com/dealicious-inc |
-| 몰로코 | 20 | 162 | https://github.com/moloco |
+| 몰로코 | 20 | 163 | https://github.com/moloco |
 | 네이버제트 | 10 | 59 | https://github.com/naverz |
 | SK텔레콤 | 8 | 45 | https://github.com/sktelecom |
 | 컬리 | 4 | 133 | https://github.com/thefarmersfront |
@@ -63,7 +63,7 @@
 | 카카오뱅크 | 4 | 65 | https://github.com/kakaobank |
 | 카카오헤어샵 | 12 | 7 | https://github.com/kakaohairshop |
 | 플라네타리움 | 220 | 221 | https://github.com/planetarium |
-| 큐브리드 | 49 | 41 | https://github.com/CUBRID |
+| 큐브리드 | 49 | 42 | https://github.com/CUBRID |
 | 코클 | 15 | 25 | https://github.com/cochlearai |
 | 스켈터랩스 | 11 | 12 | https://github.com/SkelterLabsInc |
 
