@@ -13,7 +13,7 @@
     "name": "네이버",
     "organizations": [
       {
-        "followers": 2728,
+        "followers": 2727,
         "organization_id": "naver",
         "public_repos": 295
       }
@@ -73,7 +73,7 @@
     "name": "라인",
     "organizations": [
       {
-        "followers": 1523,
+        "followers": 1524,
         "organization_id": "line",
         "public_repos": 151
       }
@@ -83,7 +83,7 @@
     "name": "당근마켓",
     "organizations": [
       {
-        "followers": 1265,
+        "followers": 1264,
         "organization_id": "daangn",
         "public_repos": 117
       }
@@ -93,7 +93,7 @@
     "name": "NHN",
     "organizations": [
       {
-        "followers": 806,
+        "followers": 804,
         "organization_id": "nhn",
         "public_repos": 108
       }
@@ -103,7 +103,7 @@
     "name": "래블업",
     "organizations": [
       {
-        "followers": 192,
+        "followers": 193,
         "organization_id": "lablup",
         "public_repos": 152
       }
@@ -163,7 +163,7 @@
     "name": "카카오",
     "organizations": [
       {
-        "followers": 659,
+        "followers": 658,
         "organization_id": "kakao",
         "public_repos": 74
       }
@@ -213,7 +213,7 @@
     "name": "우아한형제들",
     "organizations": [
       {
-        "followers": 221,
+        "followers": 222,
         "organization_id": "woowabros",
         "public_repos": 19
       }
@@ -263,7 +263,7 @@
     "name": "비바리퍼블리카",
     "organizations": [
       {
-        "followers": 1978,
+        "followers": 1977,
         "organization_id": "toss",
         "public_repos": 49
       }
@@ -573,7 +573,7 @@
     "name": "카카오뱅크",
     "organizations": [
       {
-        "followers": 65,
+        "followers": 66,
         "organization_id": "kakaobank",
         "public_repos": 4
       }
