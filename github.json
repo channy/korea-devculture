@@ -13,7 +13,7 @@
     "name": "네이버",
     "organizations": [
       {
-        "followers": 2727,
+        "followers": 2729,
         "organization_id": "naver",
         "public_repos": 295
       }
@@ -33,7 +33,7 @@
     "name": "삼성전자",
     "organizations": [
       {
-        "followers": 1754,
+        "followers": 1755,
         "organization_id": "Samsung",
         "public_repos": 190
       }
@@ -73,7 +73,7 @@
     "name": "라인",
     "organizations": [
       {
-        "followers": 1524,
+        "followers": 1526,
         "organization_id": "line",
         "public_repos": 151
       }
@@ -83,7 +83,7 @@
     "name": "당근마켓",
     "organizations": [
       {
-        "followers": 1264,
+        "followers": 1265,
         "organization_id": "daangn",
         "public_repos": 117
       }
@@ -93,7 +93,7 @@
     "name": "NHN",
     "organizations": [
       {
-        "followers": 804,
+        "followers": 805,
         "organization_id": "nhn",
         "public_repos": 108
       }
@@ -163,7 +163,7 @@
     "name": "카카오",
     "organizations": [
       {
-        "followers": 658,
+        "followers": 659,
         "organization_id": "kakao",
         "public_repos": 74
       }
@@ -213,7 +213,7 @@
     "name": "우아한형제들",
     "organizations": [
       {
-        "followers": 222,
+        "followers": 223,
         "organization_id": "woowabros",
         "public_repos": 19
       }
@@ -263,7 +263,7 @@
     "name": "비바리퍼블리카",
     "organizations": [
       {
-        "followers": 1977,
+        "followers": 1979,
         "organization_id": "toss",
         "public_repos": 49
       }
