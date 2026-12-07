@@ -6,7 +6,7 @@
 | **회사명** | **레포지터리 수** | **팔로워 수** | **Github 주소** |
 |:---|---:|---:|:---|
 | 티맥스클라우드 | 271 | 56 | https://github.com/tmax-cloud |
-| 네이버 | 295 | 2729 | https://github.com/naver |
+| 네이버 | 295 | 2730 | https://github.com/naver |
 | 인베슘 | 203 | 80 | https://github.com/hamonikr |
 | 삼성전자 | 190 | 1755 | https://github.com/Samsung |
 | 센드버드 | 212 | 383 | https://github.com/sendbird |
@@ -20,7 +20,7 @@
 | 삼성SDS | 95 | 39 | https://github.com/samsung-cnct (81)<br />https://github.com/SDSACT (7)<br />https://github.com/samsungsds-rnd (7) |
 | 뤼이드 | 50 | 69 | https://github.com/riiid |
 | 버즈빌 | 15 | 29 | https://github.com/Buzzvil |
-| 카카오 | 74 | 659 | https://github.com/kakao |
+| 카카오 | 74 | 658 | https://github.com/kakao |
 | 네이버클라우드 | 62 | 142 | https://github.com/NaverCloudPlatform |
 | 카카오브레인 | 40 | 510 | https://github.com/kakaobrain |
 | 그린랩스 | 44 | 72 | https://github.com/green-labs |
@@ -30,7 +30,7 @@
 | 한글과컴퓨터 | 6 | 37 | https://github.com/hancom-io |
 | 엔씨소프트 | 40 | 152 | https://github.com/ncsoft |
 | 버켓플레이스 | 12 | 128 | https://github.com/bucketplace |
-| 비바리퍼블리카 | 49 | 1979 | https://github.com/toss |
+| 비바리퍼블리카 | 49 | 1981 | https://github.com/toss |
 | 마이리얼트립 | 4 | 61 | https://github.com/myrealtrip |
 | 쿠팡 | 18 | 102 | https://github.com/coupang |
 | LG전자 | 22 | 139 | https://github.com/LGE-OSS |
@@ -51,7 +51,7 @@
 | 포스코ICT | 9 | 8 | https://github.com/poscoict-glueframework |
 | 요기요 | 39 | 118 | https://github.com/yogiyo |
 | 가비아 | 20 | 19 | https://github.com/gabia |
-| 힐링페이퍼 | 3 | 38 | https://github.com/healingpaper |
+| 힐링페이퍼 | 3 | 39 | https://github.com/healingpaper |
 | 11번가 | 10 | 22 | https://github.com/11st-corp |
 | 줌인터넷 | 4 | 8 | https://github.com/zuminternet |
 | 네이버랩스 | 4 | 42 | https://github.com/naverlabs |
