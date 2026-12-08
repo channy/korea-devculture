@@ -13,7 +13,7 @@
     "name": "네이버",
     "organizations": [
       {
-        "followers": 2730,
+        "followers": 2731,
         "organization_id": "naver",
         "public_repos": 295
       }
@@ -33,7 +33,7 @@
     "name": "삼성전자",
     "organizations": [
       {
-        "followers": 1755,
+        "followers": 1758,
         "organization_id": "Samsung",
         "public_repos": 190
       }
@@ -83,7 +83,7 @@
     "name": "당근마켓",
     "organizations": [
       {
-        "followers": 1265,
+        "followers": 1264,
         "organization_id": "daangn",
         "public_repos": 117
       }
@@ -195,7 +195,7 @@
       {
         "followers": 72,
         "organization_id": "green-labs",
-        "public_repos": 44
+        "public_repos": 37
       }
     ]
   },
@@ -263,7 +263,7 @@
     "name": "비바리퍼블리카",
     "organizations": [
       {
-        "followers": 1981,
+        "followers": 1982,
         "organization_id": "toss",
         "public_repos": 49
       }
@@ -315,7 +315,7 @@
       {
         "followers": 25,
         "organization_id": "yanolja",
-        "public_repos": 2
+        "public_repos": 1
       }
     ]
   },
@@ -373,7 +373,7 @@
     "name": "몰로코",
     "organizations": [
       {
-        "followers": 163,
+        "followers": 164,
         "organization_id": "moloco",
         "public_repos": 20
       }
@@ -573,7 +573,7 @@
     "name": "카카오뱅크",
     "organizations": [
       {
-        "followers": 66,
+        "followers": 65,
         "organization_id": "kakaobank",
         "public_repos": 4
       }

@@ -6,14 +6,14 @@
 | **회사명** | **레포지터리 수** | **팔로워 수** | **Github 주소** |
 |:---|---:|---:|:---|
 | 티맥스클라우드 | 271 | 56 | https://github.com/tmax-cloud |
-| 네이버 | 295 | 2730 | https://github.com/naver |
+| 네이버 | 295 | 2731 | https://github.com/naver |
 | 인베슘 | 203 | 80 | https://github.com/hamonikr |
-| 삼성전자 | 190 | 1755 | https://github.com/Samsung |
+| 삼성전자 | 190 | 1758 | https://github.com/Samsung |
 | 센드버드 | 212 | 383 | https://github.com/sendbird |
 | 데브시스터즈 | 187 | 284 | https://github.com/devsisters |
 | 리디 | 114 | 180 | https://github.com/ridi |
 | 라인 | 151 | 1526 | https://github.com/line |
-| 당근마켓 | 117 | 1265 | https://github.com/daangn |
+| 당근마켓 | 117 | 1264 | https://github.com/daangn |
 | NHN | 108 | 805 | https://github.com/nhn |
 | 래블업 | 152 | 193 | https://github.com/lablup |
 | 하이퍼커넥트 | 33 | 63 | https://github.com/hyperconnect |
@@ -23,25 +23,25 @@
 | 카카오 | 74 | 658 | https://github.com/kakao |
 | 네이버클라우드 | 62 | 142 | https://github.com/NaverCloudPlatform |
 | 카카오브레인 | 40 | 510 | https://github.com/kakaobrain |
-| 그린랩스 | 44 | 72 | https://github.com/green-labs |
+| 그린랩스 | 37 | 72 | https://github.com/green-labs |
 | 직방 | 36 | 58 | https://github.com/zigbang |
 | 우아한형제들 | 19 | 223 | https://github.com/woowabros |
 | 쏘카 | 0 | 123 | https://github.com/socar-inc |
 | 한글과컴퓨터 | 6 | 37 | https://github.com/hancom-io |
 | 엔씨소프트 | 40 | 152 | https://github.com/ncsoft |
 | 버켓플레이스 | 12 | 128 | https://github.com/bucketplace |
-| 비바리퍼블리카 | 49 | 1981 | https://github.com/toss |
+| 비바리퍼블리카 | 49 | 1982 | https://github.com/toss |
 | 마이리얼트립 | 4 | 61 | https://github.com/myrealtrip |
 | 쿠팡 | 18 | 102 | https://github.com/coupang |
 | LG전자 | 22 | 139 | https://github.com/LGE-OSS |
 | 드라마앤컴퍼니 | 7 | 42 | https://github.com/dramancompany |
-| 야놀자 | 2 | 25 | https://github.com/yanolja |
+| 야놀자 | 1 | 25 | https://github.com/yanolja |
 | VCNC | 21 | 15 | https://github.com/VCNC |
 | 다나와 | 1 | 8 | https://github.com/danawalab |
 | 뱅크샐러드 | 19 | 107 | https://github.com/banksalad |
 | 카카오엔터프라이즈 | 23 | 93 | https://github.com/kakaoenterprise |
 | 딜리셔스 | 10 | 25 | https://github.com/dealicious-inc |
-| 몰로코 | 20 | 163 | https://github.com/moloco |
+| 몰로코 | 20 | 164 | https://github.com/moloco |
 | 네이버제트 | 10 | 59 | https://github.com/naverz |
 | SK텔레콤 | 8 | 45 | https://github.com/sktelecom |
 | 컬리 | 4 | 133 | https://github.com/thefarmersfront |
@@ -60,7 +60,7 @@
 | 카카오페이 | 1 | 17 | https://github.com/kakaopay |
 | 신한은행 | 1 | 8 | https://github.com/Shinhan-Bank |
 | 크레프톤 | 0 | 7 | https://github.com/Krafton |
-| 카카오뱅크 | 4 | 66 | https://github.com/kakaobank |
+| 카카오뱅크 | 4 | 65 | https://github.com/kakaobank |
 | 카카오헤어샵 | 12 | 7 | https://github.com/kakaohairshop |
 | 플라네타리움 | 220 | 221 | https://github.com/planetarium |
 | 큐브리드 | 49 | 42 | https://github.com/CUBRID |
