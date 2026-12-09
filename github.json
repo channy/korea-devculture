@@ -13,7 +13,7 @@
     "name": "네이버",
     "organizations": [
       {
-        "followers": 2731,
+        "followers": 2729,
         "organization_id": "naver",
         "public_repos": 295
       }
@@ -43,7 +43,7 @@
     "name": "센드버드",
     "organizations": [
       {
-        "followers": 383,
+        "followers": 382,
         "organization_id": "sendbird",
         "public_repos": 212
       }
@@ -103,7 +103,7 @@
     "name": "래블업",
     "organizations": [
       {
-        "followers": 193,
+        "followers": 195,
         "organization_id": "lablup",
         "public_repos": 152
       }
@@ -203,7 +203,7 @@
     "name": "직방",
     "organizations": [
       {
-        "followers": 58,
+        "followers": 59,
         "organization_id": "zigbang",
         "public_repos": 36
       }
@@ -263,7 +263,7 @@
     "name": "비바리퍼블리카",
     "organizations": [
       {
-        "followers": 1982,
+        "followers": 1984,
         "organization_id": "toss",
         "public_repos": 49
       }

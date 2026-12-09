@@ -6,16 +6,16 @@
 | **회사명** | **레포지터리 수** | **팔로워 수** | **Github 주소** |
 |:---|---:|---:|:---|
 | 티맥스클라우드 | 271 | 56 | https://github.com/tmax-cloud |
-| 네이버 | 295 | 2731 | https://github.com/naver |
+| 네이버 | 295 | 2729 | https://github.com/naver |
 | 인베슘 | 203 | 80 | https://github.com/hamonikr |
 | 삼성전자 | 190 | 1758 | https://github.com/Samsung |
-| 센드버드 | 212 | 383 | https://github.com/sendbird |
+| 센드버드 | 212 | 382 | https://github.com/sendbird |
 | 데브시스터즈 | 187 | 284 | https://github.com/devsisters |
 | 리디 | 114 | 180 | https://github.com/ridi |
 | 라인 | 151 | 1526 | https://github.com/line |
 | 당근마켓 | 117 | 1264 | https://github.com/daangn |
 | NHN | 108 | 805 | https://github.com/nhn |
-| 래블업 | 152 | 193 | https://github.com/lablup |
+| 래블업 | 152 | 195 | https://github.com/lablup |
 | 하이퍼커넥트 | 33 | 63 | https://github.com/hyperconnect |
 | 삼성SDS | 95 | 39 | https://github.com/samsung-cnct (81)<br />https://github.com/SDSACT (7)<br />https://github.com/samsungsds-rnd (7) |
 | 뤼이드 | 50 | 69 | https://github.com/riiid |
@@ -24,13 +24,13 @@
 | 네이버클라우드 | 62 | 142 | https://github.com/NaverCloudPlatform |
 | 카카오브레인 | 40 | 510 | https://github.com/kakaobrain |
 | 그린랩스 | 37 | 72 | https://github.com/green-labs |
-| 직방 | 36 | 58 | https://github.com/zigbang |
+| 직방 | 36 | 59 | https://github.com/zigbang |
 | 우아한형제들 | 19 | 223 | https://github.com/woowabros |
 | 쏘카 | 0 | 123 | https://github.com/socar-inc |
 | 한글과컴퓨터 | 6 | 37 | https://github.com/hancom-io |
 | 엔씨소프트 | 40 | 152 | https://github.com/ncsoft |
 | 버켓플레이스 | 12 | 128 | https://github.com/bucketplace |
-| 비바리퍼블리카 | 49 | 1982 | https://github.com/toss |
+| 비바리퍼블리카 | 49 | 1984 | https://github.com/toss |
 | 마이리얼트립 | 4 | 61 | https://github.com/myrealtrip |
 | 쿠팡 | 18 | 102 | https://github.com/coupang |
 | LG전자 | 22 | 139 | https://github.com/LGE-OSS |
