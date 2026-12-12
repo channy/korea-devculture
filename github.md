@@ -6,13 +6,13 @@
 | **회사명** | **레포지터리 수** | **팔로워 수** | **Github 주소** |
 |:---|---:|---:|:---|
 | 티맥스클라우드 | 271 | 56 | https://github.com/tmax-cloud |
-| 네이버 | 295 | 2729 | https://github.com/naver |
+| 네이버 | 295 | 2731 | https://github.com/naver |
 | 인베슘 | 203 | 80 | https://github.com/hamonikr |
-| 삼성전자 | 190 | 1761 | https://github.com/Samsung |
+| 삼성전자 | 190 | 1762 | https://github.com/Samsung |
 | 센드버드 | 212 | 383 | https://github.com/sendbird |
-| 데브시스터즈 | 187 | 284 | https://github.com/devsisters |
+| 데브시스터즈 | 187 | 285 | https://github.com/devsisters |
 | 리디 | 114 | 180 | https://github.com/ridi |
-| 라인 | 151 | 1525 | https://github.com/line |
+| 라인 | 151 | 1526 | https://github.com/line |
 | 당근마켓 | 117 | 1265 | https://github.com/daangn |
 | NHN | 108 | 805 | https://github.com/nhn |
 | 래블업 | 152 | 195 | https://github.com/lablup |
