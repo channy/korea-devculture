@@ -13,7 +13,7 @@
     "name": "네이버",
     "organizations": [
       {
-        "followers": 2730,
+        "followers": 2731,
         "organization_id": "naver",
         "public_repos": 295
       }
@@ -73,7 +73,7 @@
     "name": "라인",
     "organizations": [
       {
-        "followers": 1525,
+        "followers": 1526,
         "organization_id": "line",
         "public_repos": 151
       }
@@ -263,7 +263,7 @@
     "name": "비바리퍼블리카",
     "organizations": [
       {
-        "followers": 1984,
+        "followers": 1987,
         "organization_id": "toss",
         "public_repos": 49
       }
@@ -283,7 +283,7 @@
     "name": "쿠팡",
     "organizations": [
       {
-        "followers": 103,
+        "followers": 102,
         "organization_id": "coupang",
         "public_repos": 18
       }
