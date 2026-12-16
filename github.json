@@ -13,7 +13,7 @@
     "name": "네이버",
     "organizations": [
       {
-        "followers": 2731,
+        "followers": 2732,
         "organization_id": "naver",
         "public_repos": 295
       }
@@ -33,7 +33,7 @@
     "name": "삼성전자",
     "organizations": [
       {
-        "followers": 1766,
+        "followers": 1768,
         "organization_id": "Samsung",
         "public_repos": 190
       }
@@ -223,7 +223,7 @@
     "name": "쏘카",
     "organizations": [
       {
-        "followers": 123,
+        "followers": 122,
         "organization_id": "socar-inc",
         "public_repos": 0
       }
@@ -265,7 +265,7 @@
       {
         "followers": 1987,
         "organization_id": "toss",
-        "public_repos": 49
+        "public_repos": 50
       }
     ]
   },
@@ -293,7 +293,7 @@
     "name": "LG전자",
     "organizations": [
       {
-        "followers": 137,
+        "followers": 138,
         "organization_id": "LGE-OSS",
         "public_repos": 22
       }
@@ -373,7 +373,7 @@
     "name": "몰로코",
     "organizations": [
       {
-        "followers": 165,
+        "followers": 166,
         "organization_id": "moloco",
         "public_repos": 20
       }
