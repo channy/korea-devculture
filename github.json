@@ -13,7 +13,7 @@
     "name": "네이버",
     "organizations": [
       {
-        "followers": 2732,
+        "followers": 2734,
         "organization_id": "naver",
         "public_repos": 295
       }
@@ -35,7 +35,7 @@
       {
         "followers": 1768,
         "organization_id": "Samsung",
-        "public_repos": 190
+        "public_repos": 189
       }
     ]
   },
@@ -95,7 +95,7 @@
       {
         "followers": 805,
         "organization_id": "nhn",
-        "public_repos": 108
+        "public_repos": 100
       }
     ]
   },
@@ -255,7 +255,7 @@
       {
         "followers": 128,
         "organization_id": "bucketplace",
-        "public_repos": 12
+        "public_repos": 11
       }
     ]
   },
@@ -518,7 +518,7 @@
     "name": "무신사",
     "organizations": [
       {
-        "followers": 282,
+        "followers": 283,
         "organization_id": "musinsa",
         "public_repos": 1
       }
