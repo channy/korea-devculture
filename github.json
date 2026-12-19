@@ -13,7 +13,7 @@
     "name": "네이버",
     "organizations": [
       {
-        "followers": 2736,
+        "followers": 2734,
         "organization_id": "naver",
         "public_repos": 295
       }
@@ -73,7 +73,7 @@
     "name": "라인",
     "organizations": [
       {
-        "followers": 1524,
+        "followers": 1525,
         "organization_id": "line",
         "public_repos": 151
       }
@@ -83,7 +83,7 @@
     "name": "당근마켓",
     "organizations": [
       {
-        "followers": 1266,
+        "followers": 1267,
         "organization_id": "daangn",
         "public_repos": 117
       }
