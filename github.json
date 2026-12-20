@@ -13,7 +13,7 @@
     "name": "네이버",
     "organizations": [
       {
-        "followers": 2734,
+        "followers": 2733,
         "organization_id": "naver",
         "public_repos": 295
       }
@@ -33,7 +33,7 @@
     "name": "삼성전자",
     "organizations": [
       {
-        "followers": 1771,
+        "followers": 1772,
         "organization_id": "Samsung",
         "public_repos": 189
       }
@@ -93,7 +93,7 @@
     "name": "NHN",
     "organizations": [
       {
-        "followers": 805,
+        "followers": 804,
         "organization_id": "nhn",
         "public_repos": 99
       }
@@ -263,7 +263,7 @@
     "name": "비바리퍼블리카",
     "organizations": [
       {
-        "followers": 1987,
+        "followers": 1989,
         "organization_id": "toss",
         "public_repos": 50
       }
