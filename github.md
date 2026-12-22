@@ -9,10 +9,10 @@
 | 네이버 | 295 | 2734 | https://github.com/naver |
 | 인베슘 | 203 | 80 | https://github.com/hamonikr |
 | 삼성전자 | 189 | 1774 | https://github.com/Samsung |
-| 센드버드 | 212 | 383 | https://github.com/sendbird |
-| 데브시스터즈 | 187 | 286 | https://github.com/devsisters |
+| 센드버드 | 211 | 382 | https://github.com/sendbird |
+| 데브시스터즈 | 187 | 285 | https://github.com/devsisters |
 | 리디 | 114 | 181 | https://github.com/ridi |
-| 라인 | 151 | 1526 | https://github.com/line |
+| 라인 | 151 | 1524 | https://github.com/line |
 | 당근마켓 | 117 | 1267 | https://github.com/daangn |
 | NHN | 99 | 804 | https://github.com/nhn |
 | 래블업 | 152 | 195 | https://github.com/lablup |
@@ -25,13 +25,13 @@
 | 카카오브레인 | 40 | 510 | https://github.com/kakaobrain |
 | 그린랩스 | 37 | 72 | https://github.com/green-labs |
 | 직방 | 36 | 59 | https://github.com/zigbang |
-| 우아한형제들 | 19 | 224 | https://github.com/woowabros |
-| 쏘카 | 0 | 122 | https://github.com/socar-inc |
+| 우아한형제들 | 19 | 225 | https://github.com/woowabros |
+| 쏘카 | 0 | 123 | https://github.com/socar-inc |
 | 한글과컴퓨터 | 6 | 38 | https://github.com/hancom-io |
 | 엔씨소프트 | 40 | 152 | https://github.com/ncsoft |
 | 버켓플레이스 | 11 | 128 | https://github.com/bucketplace |
 | 비바리퍼블리카 | 50 | 1989 | https://github.com/toss |
-| 마이리얼트립 | 4 | 62 | https://github.com/myrealtrip |
+| 마이리얼트립 | 4 | 63 | https://github.com/myrealtrip |
 | 쿠팡 | 18 | 102 | https://github.com/coupang |
 | LG전자 | 22 | 138 | https://github.com/LGE-OSS |
 | 드라마앤컴퍼니 | 7 | 42 | https://github.com/dramancompany |
@@ -55,7 +55,7 @@
 | 11번가 | 10 | 22 | https://github.com/11st-corp |
 | 줌인터넷 | 4 | 8 | https://github.com/zuminternet |
 | 네이버랩스 | 5 | 42 | https://github.com/naverlabs |
-| 무신사 | 1 | 283 | https://github.com/musinsa |
+| 무신사 | 1 | 285 | https://github.com/musinsa |
 | SK | 1 | 2 | https://github.com/SK-HOLDINGS-CC (0)<br />https://github.com/cloudsvcdev (1) |
 | 카카오페이 | 1 | 17 | https://github.com/kakaopay |
 | 신한은행 | 1 | 8 | https://github.com/Shinhan-Bank |

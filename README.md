@@ -16,12 +16,12 @@
 | 네이버 | 295 | 2734 | https://github.com/naver |
 | 티맥스클라우드 | 271 | 56 | https://github.com/tmax-cloud |
 | 플라네타리움 | 220 | 221 | https://github.com/planetarium |
-| 센드버드 | 212 | 383 | https://github.com/sendbird |
+| 센드버드 | 211 | 382 | https://github.com/sendbird |
 | 인베슘 | 203 | 80 | https://github.com/hamonikr |
 | 삼성전자 | 189 | 1774 | https://github.com/Samsung |
-| 데브시스터즈 | 187 | 286 | https://github.com/devsisters |
+| 데브시스터즈 | 187 | 285 | https://github.com/devsisters |
 | 래블업 | 152 | 195 | https://github.com/lablup |
-| 라인 | 151 | 1526 | https://github.com/line |
+| 라인 | 151 | 1524 | https://github.com/line |
 | 당근마켓 | 117 | 1267 | https://github.com/daangn |
 
 <!-- MARKDOWN_TABLE(GITHUB): END -->
