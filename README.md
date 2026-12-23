@@ -13,8 +13,8 @@
 
 | **회사명** | **레포지터리 수** | **팔로워 수** | **Github 주소** |
 |:---|---:|---:|:---|
-| 네이버 | 295 | 2734 | https://github.com/naver |
-| 티맥스클라우드 | 271 | 56 | https://github.com/tmax-cloud |
+| 네이버 | 295 | 2733 | https://github.com/naver |
+| 티맥스클라우드 | 271 | 55 | https://github.com/tmax-cloud |
 | 플라네타리움 | 220 | 221 | https://github.com/planetarium |
 | 센드버드 | 211 | 382 | https://github.com/sendbird |
 | 인베슘 | 203 | 80 | https://github.com/hamonikr |

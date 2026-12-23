@@ -3,7 +3,7 @@
     "name": "티맥스클라우드",
     "organizations": [
       {
-        "followers": 56,
+        "followers": 55,
         "organization_id": "tmax-cloud",
         "public_repos": 271
       }
@@ -13,7 +13,7 @@
     "name": "네이버",
     "organizations": [
       {
-        "followers": 2734,
+        "followers": 2733,
         "organization_id": "naver",
         "public_repos": 295
       }
@@ -93,7 +93,7 @@
     "name": "NHN",
     "organizations": [
       {
-        "followers": 804,
+        "followers": 803,
         "organization_id": "nhn",
         "public_repos": 99
       }
@@ -263,7 +263,7 @@
     "name": "비바리퍼블리카",
     "organizations": [
       {
-        "followers": 1989,
+        "followers": 1990,
         "organization_id": "toss",
         "public_repos": 50
       }
@@ -470,7 +470,7 @@
       {
         "followers": 19,
         "organization_id": "gabia",
-        "public_repos": 20
+        "public_repos": 21
       }
     ]
   },
