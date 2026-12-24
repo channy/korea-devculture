@@ -13,7 +13,7 @@
     "name": "네이버",
     "organizations": [
       {
-        "followers": 2733,
+        "followers": 2735,
         "organization_id": "naver",
         "public_repos": 295
       }
@@ -33,7 +33,7 @@
     "name": "삼성전자",
     "organizations": [
       {
-        "followers": 1774,
+        "followers": 1775,
         "organization_id": "Samsung",
         "public_repos": 189
       }
@@ -43,7 +43,7 @@
     "name": "센드버드",
     "organizations": [
       {
-        "followers": 382,
+        "followers": 383,
         "organization_id": "sendbird",
         "public_repos": 211
       }
@@ -163,7 +163,7 @@
     "name": "카카오",
     "organizations": [
       {
-        "followers": 657,
+        "followers": 656,
         "organization_id": "kakao",
         "public_repos": 74
       }
@@ -263,7 +263,7 @@
     "name": "비바리퍼블리카",
     "organizations": [
       {
-        "followers": 1990,
+        "followers": 1989,
         "organization_id": "toss",
         "public_repos": 50
       }
