@@ -12,8 +12,8 @@
 | 센드버드 | 211 | 383 | https://github.com/sendbird |
 | 데브시스터즈 | 187 | 285 | https://github.com/devsisters |
 | 리디 | 114 | 181 | https://github.com/ridi |
-| 라인 | 151 | 1524 | https://github.com/line |
-| 당근마켓 | 117 | 1267 | https://github.com/daangn |
+| 라인 | 151 | 1525 | https://github.com/line |
+| 당근마켓 | 117 | 1266 | https://github.com/daangn |
 | NHN | 99 | 803 | https://github.com/nhn |
 | 래블업 | 152 | 195 | https://github.com/lablup |
 | 하이퍼커넥트 | 33 | 65 | https://github.com/hyperconnect |
@@ -30,7 +30,7 @@
 | 한글과컴퓨터 | 6 | 38 | https://github.com/hancom-io |
 | 엔씨소프트 | 40 | 152 | https://github.com/ncsoft |
 | 버켓플레이스 | 11 | 128 | https://github.com/bucketplace |
-| 비바리퍼블리카 | 50 | 1989 | https://github.com/toss |
+| 비바리퍼블리카 | 50 | 1990 | https://github.com/toss |
 | 마이리얼트립 | 4 | 63 | https://github.com/myrealtrip |
 | 쿠팡 | 18 | 102 | https://github.com/coupang |
 | LG전자 | 22 | 138 | https://github.com/LGE-OSS |
@@ -60,7 +60,7 @@
 | 카카오페이 | 1 | 17 | https://github.com/kakaopay |
 | 신한은행 | 1 | 8 | https://github.com/Shinhan-Bank |
 | 크레프톤 | 0 | 7 | https://github.com/Krafton |
-| 카카오뱅크 | 4 | 65 | https://github.com/kakaobank |
+| 카카오뱅크 | 4 | 66 | https://github.com/kakaobank |
 | 카카오헤어샵 | 12 | 7 | https://github.com/kakaohairshop |
 | 플라네타리움 | 220 | 221 | https://github.com/planetarium |
 | 큐브리드 | 49 | 42 | https://github.com/CUBRID |

@@ -21,7 +21,7 @@
 | 삼성전자 | 189 | 1775 | https://github.com/Samsung |
 | 데브시스터즈 | 187 | 285 | https://github.com/devsisters |
 | 래블업 | 152 | 195 | https://github.com/lablup |
-| 라인 | 151 | 1524 | https://github.com/line |
-| 당근마켓 | 117 | 1267 | https://github.com/daangn |
+| 라인 | 151 | 1525 | https://github.com/line |
+| 당근마켓 | 117 | 1266 | https://github.com/daangn |
 
 <!-- MARKDOWN_TABLE(GITHUB): END -->
