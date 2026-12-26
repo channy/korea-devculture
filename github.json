@@ -13,7 +13,7 @@
     "name": "네이버",
     "organizations": [
       {
-        "followers": 2735,
+        "followers": 2736,
         "organization_id": "naver",
         "public_repos": 295
       }
@@ -163,7 +163,7 @@
     "name": "카카오",
     "organizations": [
       {
-        "followers": 656,
+        "followers": 657,
         "organization_id": "kakao",
         "public_repos": 74
       }
@@ -173,7 +173,7 @@
     "name": "네이버클라우드",
     "organizations": [
       {
-        "followers": 142,
+        "followers": 143,
         "organization_id": "NaverCloudPlatform",
         "public_repos": 62
       }
@@ -293,7 +293,7 @@
     "name": "LG전자",
     "organizations": [
       {
-        "followers": 138,
+        "followers": 139,
         "organization_id": "LGE-OSS",
         "public_repos": 22
       }

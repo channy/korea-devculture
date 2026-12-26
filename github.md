@@ -6,7 +6,7 @@
 | **회사명** | **레포지터리 수** | **팔로워 수** | **Github 주소** |
 |:---|---:|---:|:---|
 | 티맥스클라우드 | 271 | 55 | https://github.com/tmax-cloud |
-| 네이버 | 295 | 2735 | https://github.com/naver |
+| 네이버 | 295 | 2736 | https://github.com/naver |
 | 인베슘 | 203 | 80 | https://github.com/hamonikr |
 | 삼성전자 | 189 | 1775 | https://github.com/Samsung |
 | 센드버드 | 211 | 383 | https://github.com/sendbird |
@@ -20,8 +20,8 @@
 | 삼성SDS | 95 | 39 | https://github.com/samsung-cnct (81)<br />https://github.com/SDSACT (7)<br />https://github.com/samsungsds-rnd (7) |
 | 뤼이드 | 50 | 69 | https://github.com/riiid |
 | 버즈빌 | 15 | 29 | https://github.com/Buzzvil |
-| 카카오 | 74 | 656 | https://github.com/kakao |
-| 네이버클라우드 | 62 | 142 | https://github.com/NaverCloudPlatform |
+| 카카오 | 74 | 657 | https://github.com/kakao |
+| 네이버클라우드 | 62 | 143 | https://github.com/NaverCloudPlatform |
 | 카카오브레인 | 40 | 510 | https://github.com/kakaobrain |
 | 그린랩스 | 37 | 72 | https://github.com/green-labs |
 | 직방 | 36 | 59 | https://github.com/zigbang |
@@ -33,7 +33,7 @@
 | 비바리퍼블리카 | 50 | 1990 | https://github.com/toss |
 | 마이리얼트립 | 4 | 63 | https://github.com/myrealtrip |
 | 쿠팡 | 18 | 102 | https://github.com/coupang |
-| LG전자 | 22 | 138 | https://github.com/LGE-OSS |
+| LG전자 | 22 | 139 | https://github.com/LGE-OSS |
 | 드라마앤컴퍼니 | 7 | 42 | https://github.com/dramancompany |
 | 야놀자 | 1 | 25 | https://github.com/yanolja |
 | VCNC | 21 | 15 | https://github.com/VCNC |
