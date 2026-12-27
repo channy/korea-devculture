@@ -73,7 +73,7 @@
     "name": "라인",
     "organizations": [
       {
-        "followers": 1525,
+        "followers": 1527,
         "organization_id": "line",
         "public_repos": 151
       }
@@ -83,7 +83,7 @@
     "name": "당근마켓",
     "organizations": [
       {
-        "followers": 1266,
+        "followers": 1265,
         "organization_id": "daangn",
         "public_repos": 117
       }
@@ -283,7 +283,7 @@
     "name": "쿠팡",
     "organizations": [
       {
-        "followers": 102,
+        "followers": 101,
         "organization_id": "coupang",
         "public_repos": 18
       }
@@ -543,7 +543,7 @@
     "name": "카카오페이",
     "organizations": [
       {
-        "followers": 17,
+        "followers": 16,
         "organization_id": "kakaopay",
         "public_repos": 1
       }

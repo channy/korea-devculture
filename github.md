@@ -12,8 +12,8 @@
 | 센드버드 | 211 | 383 | https://github.com/sendbird |
 | 데브시스터즈 | 187 | 285 | https://github.com/devsisters |
 | 리디 | 114 | 181 | https://github.com/ridi |
-| 라인 | 151 | 1525 | https://github.com/line |
-| 당근마켓 | 117 | 1266 | https://github.com/daangn |
+| 라인 | 151 | 1527 | https://github.com/line |
+| 당근마켓 | 117 | 1265 | https://github.com/daangn |
 | NHN | 99 | 803 | https://github.com/nhn |
 | 래블업 | 152 | 195 | https://github.com/lablup |
 | 하이퍼커넥트 | 33 | 65 | https://github.com/hyperconnect |
@@ -32,7 +32,7 @@
 | 버켓플레이스 | 11 | 128 | https://github.com/bucketplace |
 | 비바리퍼블리카 | 50 | 1990 | https://github.com/toss |
 | 마이리얼트립 | 4 | 63 | https://github.com/myrealtrip |
-| 쿠팡 | 18 | 102 | https://github.com/coupang |
+| 쿠팡 | 18 | 101 | https://github.com/coupang |
 | LG전자 | 22 | 139 | https://github.com/LGE-OSS |
 | 드라마앤컴퍼니 | 7 | 42 | https://github.com/dramancompany |
 | 야놀자 | 1 | 25 | https://github.com/yanolja |
@@ -57,7 +57,7 @@
 | 네이버랩스 | 5 | 42 | https://github.com/naverlabs |
 | 무신사 | 1 | 285 | https://github.com/musinsa |
 | SK | 1 | 2 | https://github.com/SK-HOLDINGS-CC (0)<br />https://github.com/cloudsvcdev (1) |
-| 카카오페이 | 1 | 17 | https://github.com/kakaopay |
+| 카카오페이 | 1 | 16 | https://github.com/kakaopay |
 | 신한은행 | 1 | 8 | https://github.com/Shinhan-Bank |
 | 크레프톤 | 0 | 7 | https://github.com/Krafton |
 | 카카오뱅크 | 4 | 66 | https://github.com/kakaobank |
