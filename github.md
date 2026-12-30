@@ -6,23 +6,23 @@
 | **회사명** | **레포지터리 수** | **팔로워 수** | **Github 주소** |
 |:---|---:|---:|:---|
 | 티맥스클라우드 | 271 | 55 | https://github.com/tmax-cloud |
-| 네이버 | 295 | 2739 | https://github.com/naver |
+| 네이버 | 295 | 2738 | https://github.com/naver |
 | 인베슘 | 203 | 80 | https://github.com/hamonikr |
-| 삼성전자 | 189 | 1779 | https://github.com/Samsung |
+| 삼성전자 | 189 | 1782 | https://github.com/Samsung |
 | 센드버드 | 211 | 383 | https://github.com/sendbird |
 | 데브시스터즈 | 187 | 285 | https://github.com/devsisters |
 | 리디 | 114 | 181 | https://github.com/ridi |
-| 라인 | 151 | 1529 | https://github.com/line |
-| 당근마켓 | 117 | 1265 | https://github.com/daangn |
+| 라인 | 151 | 1532 | https://github.com/line |
+| 당근마켓 | 117 | 1266 | https://github.com/daangn |
 | NHN | 99 | 803 | https://github.com/nhn |
 | 래블업 | 152 | 195 | https://github.com/lablup |
-| 하이퍼커넥트 | 33 | 66 | https://github.com/hyperconnect |
+| 하이퍼커넥트 | 33 | 67 | https://github.com/hyperconnect |
 | 삼성SDS | 95 | 39 | https://github.com/samsung-cnct (81)<br />https://github.com/SDSACT (7)<br />https://github.com/samsungsds-rnd (7) |
 | 뤼이드 | 50 | 69 | https://github.com/riiid |
 | 버즈빌 | 15 | 29 | https://github.com/Buzzvil |
 | 카카오 | 74 | 657 | https://github.com/kakao |
 | 네이버클라우드 | 62 | 143 | https://github.com/NaverCloudPlatform |
-| 카카오브레인 | 40 | 510 | https://github.com/kakaobrain |
+| 카카오브레인 | 40 | 509 | https://github.com/kakaobrain |
 | 그린랩스 | 37 | 72 | https://github.com/green-labs |
 | 직방 | 36 | 59 | https://github.com/zigbang |
 | 우아한형제들 | 19 | 225 | https://github.com/woowabros |
