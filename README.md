@@ -17,7 +17,7 @@
 | 티맥스클라우드 | 271 | 55 | https://github.com/tmax-cloud |
 | 플라네타리움 | 220 | 221 | https://github.com/planetarium |
 | 센드버드 | 211 | 383 | https://github.com/sendbird |
-| 인베슘 | 203 | 80 | https://github.com/hamonikr |
+| 인베슘 | 203 | 81 | https://github.com/hamonikr |
 | 삼성전자 | 189 | 1782 | https://github.com/Samsung |
 | 데브시스터즈 | 187 | 285 | https://github.com/devsisters |
 | 래블업 | 152 | 195 | https://github.com/lablup |

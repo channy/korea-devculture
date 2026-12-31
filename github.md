@@ -7,7 +7,7 @@
 |:---|---:|---:|:---|
 | 티맥스클라우드 | 271 | 55 | https://github.com/tmax-cloud |
 | 네이버 | 295 | 2738 | https://github.com/naver |
-| 인베슘 | 203 | 80 | https://github.com/hamonikr |
+| 인베슘 | 203 | 81 | https://github.com/hamonikr |
 | 삼성전자 | 189 | 1782 | https://github.com/Samsung |
 | 센드버드 | 211 | 383 | https://github.com/sendbird |
 | 데브시스터즈 | 187 | 285 | https://github.com/devsisters |
@@ -30,7 +30,7 @@
 | 한글과컴퓨터 | 6 | 38 | https://github.com/hancom-io |
 | 엔씨소프트 | 40 | 152 | https://github.com/ncsoft |
 | 버켓플레이스 | 11 | 128 | https://github.com/bucketplace |
-| 비바리퍼블리카 | 50 | 1991 | https://github.com/toss |
+| 비바리퍼블리카 | 50 | 1992 | https://github.com/toss |
 | 마이리얼트립 | 4 | 63 | https://github.com/myrealtrip |
 | 쿠팡 | 18 | 101 | https://github.com/coupang |
 | LG전자 | 22 | 139 | https://github.com/LGE-OSS |
@@ -54,7 +54,7 @@
 | 힐링페이퍼 | 3 | 39 | https://github.com/healingpaper |
 | 11번가 | 10 | 22 | https://github.com/11st-corp |
 | 줌인터넷 | 4 | 8 | https://github.com/zuminternet |
-| 네이버랩스 | 5 | 42 | https://github.com/naverlabs |
+| 네이버랩스 | 5 | 41 | https://github.com/naverlabs |
 | 무신사 | 1 | 286 | https://github.com/musinsa |
 | SK | 1 | 2 | https://github.com/SK-HOLDINGS-CC (0)<br />https://github.com/cloudsvcdev (1) |
 | 카카오페이 | 1 | 17 | https://github.com/kakaopay |
@@ -63,7 +63,7 @@
 | 카카오뱅크 | 4 | 66 | https://github.com/kakaobank |
 | 카카오헤어샵 | 12 | 7 | https://github.com/kakaohairshop |
 | 플라네타리움 | 220 | 221 | https://github.com/planetarium |
-| 큐브리드 | 49 | 42 | https://github.com/CUBRID |
+| 큐브리드 | 49 | 41 | https://github.com/CUBRID |
 | 코클 | 15 | 25 | https://github.com/cochlearai |
 | 스켈터랩스 | 11 | 12 | https://github.com/SkelterLabsInc |
 
