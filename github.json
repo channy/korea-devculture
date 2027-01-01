@@ -13,7 +13,7 @@
     "name": "네이버",
     "organizations": [
       {
-        "followers": 2738,
+        "followers": 2739,
         "organization_id": "naver",
         "public_repos": 295
       }
@@ -93,7 +93,7 @@
     "name": "NHN",
     "organizations": [
       {
-        "followers": 803,
+        "followers": 804,
         "organization_id": "nhn",
         "public_repos": 99
       }
@@ -105,7 +105,7 @@
       {
         "followers": 195,
         "organization_id": "lablup",
-        "public_repos": 152
+        "public_repos": 153
       }
     ]
   },
@@ -153,7 +153,7 @@
     "name": "버즈빌",
     "organizations": [
       {
-        "followers": 29,
+        "followers": 30,
         "organization_id": "Buzzvil",
         "public_repos": 15
       }
@@ -263,7 +263,7 @@
     "name": "비바리퍼블리카",
     "organizations": [
       {
-        "followers": 1992,
+        "followers": 1993,
         "organization_id": "toss",
         "public_repos": 50
       }
