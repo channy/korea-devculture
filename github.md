@@ -6,14 +6,14 @@
 | **회사명** | **레포지터리 수** | **팔로워 수** | **Github 주소** |
 |:---|---:|---:|:---|
 | 티맥스클라우드 | 271 | 55 | https://github.com/tmax-cloud |
-| 네이버 | 295 | 2739 | https://github.com/naver |
+| 네이버 | 295 | 2738 | https://github.com/naver |
 | 인베슘 | 203 | 81 | https://github.com/hamonikr |
-| 삼성전자 | 189 | 1782 | https://github.com/Samsung |
+| 삼성전자 | 189 | 1783 | https://github.com/Samsung |
 | 센드버드 | 211 | 383 | https://github.com/sendbird |
 | 데브시스터즈 | 187 | 285 | https://github.com/devsisters |
 | 리디 | 114 | 181 | https://github.com/ridi |
 | 라인 | 151 | 1532 | https://github.com/line |
-| 당근마켓 | 117 | 1266 | https://github.com/daangn |
+| 당근마켓 | 117 | 1267 | https://github.com/daangn |
 | NHN | 99 | 804 | https://github.com/nhn |
 | 래블업 | 153 | 195 | https://github.com/lablup |
 | 하이퍼커넥트 | 33 | 67 | https://github.com/hyperconnect |
@@ -25,12 +25,12 @@
 | 카카오브레인 | 40 | 509 | https://github.com/kakaobrain |
 | 그린랩스 | 37 | 72 | https://github.com/green-labs |
 | 직방 | 36 | 59 | https://github.com/zigbang |
-| 우아한형제들 | 19 | 225 | https://github.com/woowabros |
+| 우아한형제들 | 19 | 226 | https://github.com/woowabros |
 | 쏘카 | 0 | 123 | https://github.com/socar-inc |
 | 한글과컴퓨터 | 6 | 38 | https://github.com/hancom-io |
 | 엔씨소프트 | 40 | 152 | https://github.com/ncsoft |
 | 버켓플레이스 | 11 | 128 | https://github.com/bucketplace |
-| 비바리퍼블리카 | 50 | 1993 | https://github.com/toss |
+| 비바리퍼블리카 | 50 | 1992 | https://github.com/toss |
 | 마이리얼트립 | 4 | 63 | https://github.com/myrealtrip |
 | 쿠팡 | 18 | 101 | https://github.com/coupang |
 | LG전자 | 22 | 139 | https://github.com/LGE-OSS |
@@ -43,7 +43,7 @@
 | 딜리셔스 | 10 | 25 | https://github.com/dealicious-inc |
 | 몰로코 | 20 | 166 | https://github.com/moloco |
 | 네이버제트 | 10 | 59 | https://github.com/naverz |
-| SK텔레콤 | 8 | 45 | https://github.com/sktelecom |
+| SK텔레콤 | 8 | 46 | https://github.com/sktelecom |
 | 컬리 | 4 | 134 | https://github.com/thefarmersfront |
 | 티몬 | 8 | 1 | https://github.com/tmoncorp |
 | 메가존클라우드 | 8 | 3 | https://github.com/megazone-devops |
